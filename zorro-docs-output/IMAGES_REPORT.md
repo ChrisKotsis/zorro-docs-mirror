@@ -149,4 +149,4 @@
 - bridge2.png (https://zorro-project.com/manual/images/bridge2.png)
 
 ## Last Updated
-2026-12-26T08:25:34.394Z
+2026-12-27T08:30:54.910Z
